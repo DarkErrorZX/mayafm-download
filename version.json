@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "https://github.com/DarkErrorZX/mayafm-download/raw/main/MayaFM-Setup.exe",
-  "notes": "Nou: widget pe desktop (mini-player mereu deasupra) și mod ecran complet cu ceas, carusel de coperți și videoclipul în centru."
+  "notes": "Mod grafic sigur: pornire mai compatibilă, ca să nu mai înghețe la deschidere pe plăci video vechi. Plus widget pe desktop și mod ecran complet."
 }
