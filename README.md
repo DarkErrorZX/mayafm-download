@@ -8,4 +8,4 @@
 
 Pe telefon folosește [mayafm.vercel.app](https://mayafm.vercel.app).
 
-SHA-256: `26fb8da342229eec008d82d6935a48824c6a8a82c7194117572252346f71a1ef`
+SHA-256: `53f7b1fa5c9febd6d8a5a5469c0baba2481688d2f1903c1c90e0d12915590d69`
